@@ -19,4 +19,6 @@ python kb.py export
 python -m unittest -v
 ```
 
+[Educational calculation helpers](calculations.py) implement amount, molarity, Gibbs energy, first-order decay, half-life and pH from activity. They are idealized arithmetic models, not practical laboratory instructions.
+
 For AI-assisted research, combine this KB with the [AI KB](https://github.com/faheemkhaskheli9/AI-Knowledge-Base). For medical questions use the [Medical KB](https://github.com/faheemkhaskheli9/Medical-Knowledge-Base) and current clinical sources. See the [shared router](https://github.com/faheemkhaskheli9/AI-Knowledge-Base/blob/main/CHATGPT-KB-ROUTER.md).
