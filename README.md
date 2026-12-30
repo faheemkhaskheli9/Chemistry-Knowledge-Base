@@ -1,3 +1,5 @@
+> **Knowledge base consolidation:** The active destination for this domain is [Physical-Sciences-Knowledge-Base/chemistry](https://github.com/faheemkhaskheli9/Physical-Sciences-Knowledge-Base/tree/main/chemistry). This repository is retained for historical commits, branches, issues and pull requests. Use the destination for new knowledge contributions.
+
 # Chemistry Knowledge Base
 
 An open, structured reference for chemistry learners, researchers, engineers and AI agents. Original educational notes, not experimental protocols or clinical advice. Every initial topic is a draft pending independent review.
